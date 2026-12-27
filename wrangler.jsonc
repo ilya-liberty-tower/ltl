@@ -1,7 +1,7 @@
 {
   // Ustawienia serwera Cloudflare. "name" musi być takie samo jak nazwa projektu w panelu Cloudflare.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "grafik-dostaw",
+  "name": "ltl",
   "main": "src/server.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
