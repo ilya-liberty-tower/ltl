@@ -1,0 +1,12 @@
+{
+  // Ustawienia serwera Cloudflare. "name" musi być takie samo jak nazwa projektu w panelu Cloudflare.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "grafik-dostaw",
+  "main": "src/server.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/g/*", "/l/*"] },
+  "durable_objects": { "bindings": [{ "name": "BUDOWA", "class_name": "Budowa" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Budowa"] }],
+  "version_metadata": { "binding": "WERSJA" }
+}
